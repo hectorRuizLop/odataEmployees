@@ -1,0 +1,34 @@
+<mvc:View controllerName="com.nbx.odatav2.controller.Main"
+    xmlns:mvc="sap.ui.core.mvc"
+    xmlns="sap.m">
+    <Page id="page" title="{i18n>title}">
+        <content>
+            <Table items="{/Employees}">
+                <columns>
+                    <Column width="3em">
+                        <Text text= "ID"/>
+                    </Column>
+                    <Column>
+                        <Text text= "Nombre"/>
+                    </Column>
+
+                    <Column>
+                        <Text text= "Apellido"/>
+                    </Column>
+                </columns>
+                    <items>
+                        <ColumnListItem>
+                            <cells>
+                                <Text text="{EmployeeID}" />
+                                <Text text="{FirstName}" />
+                                <Text text="{LastName}" />
+                                <Text text="{Title}" />
+                            </cells>
+                        </ColumnListItem>
+                    </items>  
+            </Table>
+
+        </content>
+
+    </Page>
+</mvc:View>
