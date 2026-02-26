@@ -66,7 +66,10 @@
       "": {
         "dataSource": "mainService",
         "preload": true,
-        "settings": {}
+        "settings": {
+          "useBatch": false,
+          "tokenHandling": false
+        }
       }
     },
     "resources": {
@@ -85,8 +88,7 @@
         "type": "View",
         "viewType": "XML",
         "path": "com.nbx.odatav2.view",
-        "async": true,
-        "viewPath": "com.nbx.odatav2.view"
+        "async": true
       },
       "routes": [
         {
@@ -95,12 +97,25 @@
           "target": [
             "TargetMain"
           ]
+        },
+        {
+          "name": "RouteView2",
+          "pattern": "empleado/{employeeId}",
+          "target": [
+            "TargetView2"
+          ]
         }
       ],
       "targets": {
         "TargetMain": {
           "id": "Main",
-          "name": "Main"
+          "name": "Main",
+          "viewId": "Main"
+        },
+        "TargetView2": {
+          "id": "View2",
+          "name": "View2",
+          "viewId": "View2"
         }
       }
     },

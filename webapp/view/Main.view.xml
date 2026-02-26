@@ -17,12 +17,11 @@
                     </Column>
                 </columns>
                     <items>
-                        <ColumnListItem>
+                        <ColumnListItem type="Navigation" press=".onPressItem">
                             <cells>
                                 <Text text="{EmployeeID}" />
                                 <Text text="{FirstName}" />
                                 <Text text="{LastName}" />
-                                <Text text="{Title}" />
                             </cells>
                         </ColumnListItem>
                     </items>  

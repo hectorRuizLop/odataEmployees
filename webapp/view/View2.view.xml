@@ -1,0 +1,19 @@
+<mvc:View controllerName="com.nbx.odatav2.controller.View2"
+    xmlns:mvc="sap.ui.core.mvc"
+    xmlns="sap.m">
+    
+    <Page title="Detalle del Empleado" showNavButton="true" navButtonPress=".onNavBack">
+        <content>
+            <ObjectHeader
+                title="{FirstName} {LastName}"
+                number="{EmployeeID}"
+                numberUnit="ID">
+                <attributes>
+                    <ObjectAttribute title="Cargo" text="{Title}" />
+                    <ObjectAttribute title="Ciudad" text="{City}" />
+                    <ObjectAttribute title="País" text="{Country}" />
+                </attributes>
+            </ObjectHeader>
+        </content>
+    </Page>
+</mvc:View>
